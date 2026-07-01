@@ -1,0 +1,359 @@
+canonical_identifier: bkk:krp/KR6k0273/v1
+canonical_location: https://kanripo.org/bkk/KR6k0273/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 事鈔略科
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/G/G104/G104n2258.xml
+    old_id: G104n2258
+  edition:
+    short: bkk
+editions:
+- short: 佛教
+  label: 佛教
+  source_xml_id: wit.orig
+- short: G
+assets:
+  parts:
+  - {seq: 0, filename: KR6k0273_000.yaml, hash: 'sha256:f907c6e27ae8e4333d0e4912a48005f222a2a82315b967a1dba58c9506cec5c1'}
+  - {seq: 1, filename: KR6k0273_001.yaml, hash: 'sha256:688a459b890a654a0c379b2077f762b745e37fc05bd594931a74c5022ac90a81'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6k0273_001.markers.yaml, hash: 'sha256:98116ff93627723f4466efff559c1c8ffbaebf47e1d05b81e848e0965768adc6'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6k0273_G_001-juan-start
+    span:
+    - body
+    - 0
+    - 5450
+  label: 事鈔略科第二次錄寫本　辛巳閏六月居檀林禪苑
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0273_G_001-mulu-1
+    span:
+    - body
+    - 2
+    - 2
+  label: 說例
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0273_G_001-mulu-2
+    span:
+    - body
+    - 288
+    - 288
+  label: 鈔序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0273_G_001-mulu-3
+    span:
+    - body
+    - 500
+    - 500
+  label: 標宗顯德篇第一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0273_G_001-mulu-4
+    span:
+    - body
+    - 555
+    - 555
+  label: 集僧通局篇第二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0273_G_001-mulu-5
+    span:
+    - body
+    - 652
+    - 652
+  label: 足數眾相篇第三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0273_G_001-mulu-6
+    span:
+    - body
+    - 697
+    - 697
+  label: 受欲是非篇第四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0273_G_001-mulu-7
+    span:
+    - body
+    - 752
+    - 752
+  label: 通辨羯磨篇第五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0273_G_001-mulu-8
+    span:
+    - body
+    - 882
+    - 882
+  label: 結界方法篇第六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0273_G_001-mulu-9
+    span:
+    - body
+    - 1097
+    - 1097
+  label: 僧網大綱篇第七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0273_G_001-mulu-10
+    span:
+    - body
+    - 1266
+    - 1266
+  label: 受戒緣集篇第八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0273_G_001-mulu-11
+    span:
+    - body
+    - 1621
+    - 1621
+  label: 師資相攝篇第九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0273_G_001-mulu-12
+    span:
+    - body
+    - 1735
+    - 1735
+  label: 說戒正儀篇第十
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0273_G_001-mulu-13
+    span:
+    - body
+    - 1822
+    - 1822
+  label: 安居策修篇第十一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0273_G_001-mulu-14
+    span:
+    - body
+    - 2030
+    - 2030
+  label: 自恣宗要篇第十二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0273_G_001-mulu-15
+    span:
+    - body
+    - 2201
+    - 2201
+  label: 篇聚名報篇第十三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0273_G_001-mulu-16
+    span:
+    - body
+    - 2264
+    - 2264
+  label: 隨戒釋相篇第十四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0273_G_001-mulu-17
+    span:
+    - body
+    - 2991
+    - 2991
+  label: 持犯方軌篇第十五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0273_G_001-mulu-18
+    span:
+    - body
+    - 3254
+    - 3254
+  label: 懺六聚法篇第十六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0273_G_001-mulu-19
+    span:
+    - body
+    - 3679
+    - 3679
+  label: 二衣總別篇第十七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0273_G_001-mulu-20
+    span:
+    - body
+    - 4201
+    - 4201
+  label: 四藥受淨篇第十八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0273_G_001-mulu-21
+    span:
+    - body
+    - 4550
+    - 4550
+  label: 鉢器制聽篇第十九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0273_G_001-mulu-22
+    span:
+    - body
+    - 4591
+    - 4591
+  label: 對施興治篇第二十
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0273_G_001-mulu-23
+    span:
+    - body
+    - 4649
+    - 4649
+  label: 頭陀行儀篇第二十一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0273_G_001-mulu-24
+    span:
+    - body
+    - 4732
+    - 4732
+  label: 僧像致敬篇第二十二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0273_G_001-mulu-25
+    span:
+    - body
+    - 4820
+    - 4820
+  label: 訃請設則篇第二十三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0273_G_001-mulu-26
+    span:
+    - body
+    - 4882
+    - 4882
+  label: 遵俗化方篇第二十四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0273_G_001-mulu-27
+    span:
+    - body
+    - 4987
+    - 4987
+  label: 主客相待篇第二十五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0273_G_001-mulu-28
+    span:
+    - body
+    - 5026
+    - 5026
+  label: 瞻病送終篇第二十六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0273_G_001-mulu-29
+    span:
+    - body
+    - 5076
+    - 5076
+  label: 諸雜要行篇第二十七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0273_G_001-mulu-30
+    span:
+    - body
+    - 5136
+    - 5136
+  label: 沙彌別行篇第二十八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0273_G_001-mulu-31
+    span:
+    - body
+    - 5257
+    - 5257
+  label: 尼眾別行篇第二十九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0273_G_001-mulu-32
+    span:
+    - body
+    - 5386
+    - 5386
+  label: 諸部別行篇第三十
+  type: mulu
+  level: 1
+hash: sha256:0861f618a3eb002c84e9c49408bd73615588629406a9bbae6972c001b77ce27b
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

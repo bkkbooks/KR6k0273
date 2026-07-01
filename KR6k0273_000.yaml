@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6k0273/g/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 事鈔略科
+  edition:
+    short: g
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/G/G104/G104n2258.xml
+    old_id: G104n2258
+hash: sha256:f907c6e27ae8e4333d0e4912a48005f222a2a82315b967a1dba58c9506cec5c1

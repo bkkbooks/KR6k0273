@@ -19,9 +19,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6k0273_000.yaml, hash: 'sha256:f907c6e27ae8e4333d0e4912a48005f222a2a82315b967a1dba58c9506cec5c1'}
-  - {seq: 1, filename: KR6k0273_001.yaml, hash: 'sha256:688a459b890a654a0c379b2077f762b745e37fc05bd594931a74c5022ac90a81'}
+  - {seq: 1, filename: KR6k0273_001.yaml, hash: 'sha256:fe35c0c506bb6d6a8e1860f319f3815330942c85b22ddc928c4e10f2c53be121'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6k0273_001.markers.yaml, hash: 'sha256:98116ff93627723f4466efff559c1c8ffbaebf47e1d05b81e848e0965768adc6'}
+  - {seq: 0, role: markers, filename: assets/KR6k0273_000.markers.yaml, hash: 'sha256:9e44b37365aa3314d719931d9b0445cd2e5f4fe3ba31cfca2274191f4fa3768c'}
+  - {seq: 1, role: markers, filename: assets/KR6k0273_001.markers.yaml, hash: 'sha256:5c1362da2a233defa28dbab553fbc48ffd46fa866aa72d3035675edd2650cbf0'}
 table_of_contents:
 - ref:
     seq: 1
@@ -353,7 +354,4 @@ table_of_contents:
   label: 諸部別行篇第三十
   type: mulu
   level: 1
-hash: sha256:0861f618a3eb002c84e9c49408bd73615588629406a9bbae6972c001b77ce27b
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:261ad902acd18813c9a14725601ce9a61d7ccad79a87e77bf6f99379105e9377

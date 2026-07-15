@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6k0273/v1
 canonical_location: https://kanripo.org/bkk/KR6k0273/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 事鈔略科
   source:
@@ -19,10 +19,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6k0273_000.yaml, hash: 'sha256:f907c6e27ae8e4333d0e4912a48005f222a2a82315b967a1dba58c9506cec5c1'}
-  - {seq: 1, filename: KR6k0273_001.yaml, hash: 'sha256:fe35c0c506bb6d6a8e1860f319f3815330942c85b22ddc928c4e10f2c53be121'}
+  - {seq: 1, filename: KR6k0273_001.yaml, hash: 'sha256:a39b43fb22122a4465f5faea4a29318520c2193edc2947f768c8f47713203c78'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6k0273_000.markers.yaml, hash: 'sha256:9e44b37365aa3314d719931d9b0445cd2e5f4fe3ba31cfca2274191f4fa3768c'}
-  - {seq: 1, role: markers, filename: assets/KR6k0273_001.markers.yaml, hash: 'sha256:5c1362da2a233defa28dbab553fbc48ffd46fa866aa72d3035675edd2650cbf0'}
+  - {seq: 1, role: markers, filename: assets/KR6k0273_001.markers.yaml, hash: 'sha256:daaacf13dd0491219afc33a378046dae00acfb45c293856fba753c0e4dbddfd3'}
 table_of_contents:
 - ref:
     seq: 1
@@ -354,4 +354,7 @@ table_of_contents:
   label: 諸部別行篇第三十
   type: mulu
   level: 1
-hash: sha256:261ad902acd18813c9a14725601ce9a61d7ccad79a87e77bf6f99379105e9377
+hash: sha256:de1ace6a9246ba3b6a482ece12936ec776a758346f761fd3216568533f7af65c
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
